@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile><diagram name="Page-1"><mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0"><root>
+<mxCell id="0" />
+<mxCell id="1" parent="0" />
+<mxCell id="Q1" value="Початок&lt;br&gt;calculate_total_ram()" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="190" y="20" width="220" height="60" as="geometry" /></mxCell>
+<mxCell id="Q2" value="total_ram = 0&lt;br&gt;size = self.count&lt;br&gt;i = 0" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="200" y="120" width="200" height="80" as="geometry" /></mxCell>
+<mxCell id="Q3" value="i &lt; size?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="200" y="240" width="200" height="80" as="geometry" /></mxCell>
+<mxCell id="Q4" value="pc_name, ram = dequeue()" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="180" y="360" width="240" height="60" as="geometry" /></mxCell>
+<mxCell id="Q5" value="total_ram += ram" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="220" y="460" width="160" height="60" as="geometry" /></mxCell>
+<mxCell id="Q6" value="enqueue(pc_name, ram)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="200" y="560" width="200" height="60" as="geometry" /></mxCell>
+<mxCell id="Q7" value="i += 1" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="240" y="660" width="120" height="60" as="geometry" /></mxCell>
+<mxCell id="Q8" value="Повернення&lt;br&gt;total_ram" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="240" y="780" width="120" height="40" as="geometry" /></mxCell>
+<mxCell id="EQ1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Q1" target="Q2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="EQ2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Q2" target="Q3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="EQ3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Q3" target="Q4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="EQ3_lbl" value="ТАК" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="EQ3"><mxGeometry x="-0.2" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry></mxCell>
+<mxCell id="EQ4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Q3" target="Q8"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="460" y="280" /><mxPoint x="460" y="750" /><mxPoint x="300" y="750" /></Array></mxGeometry></mxCell>
+<mxCell id="EQ4_lbl" value="НІ" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="EQ4"><mxGeometry x="-0.2" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry></mxCell>
+<mxCell id="EQ5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Q4" target="Q5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="EQ6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Q5" target="Q6"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="EQ7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Q6" target="Q7"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="EQ8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Q7" target="Q3"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="120" y="690" /><mxPoint x="120" y="280" /></Array></mxGeometry></mxCell>
+</root></mxGraphModel></diagram></mxfile>
